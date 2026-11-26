@@ -1,0 +1,101 @@
+Texas Energy Consumption & Demand Analysis
+
+Finding #1: Historical Electricity Demand
+
+The historical ERCOT demand chart is showing recurring seasonal fluctuations and an apparent increase in daily average electricity demand over the years.
+
+Finding #2: Monthly Electricity Demand
+
+August has the highest average electricity demand, at approximately 58,000 MW, while March has the lowest, at approximately 40,000 MW.
+
+Summer months generally experience higher electricity demand than spring and autumn months.
+
+Finding #3: Hourly Electricity Demand
+
+The hourly demand analysis shows that electricity demand is lowest around reported Hour 4, at approximately 39,000 MW.
+
+Demand increases throughout the day and reaches its highest average around reported Hour 18, at approximately 54,300 MW.
+
+After the peak, electricity demand gradually declines.
+
+It suggests that ERCOT experiences a substantial difference between daytime and overnight electricity demand. Commercial activity and cooling requirements may contribute to the pattern, although further analysis is needed to confirm the causes.
+
+Finding #4: Weekday vs. Weekend Electricity Demand
+
+This analysis shows that average electricity demand is higher during weekdays than weekends.
+
+Weekday demand averages approximately 47.800 MW, compared with approximately 45,800 MW on weekends.
+
+This difference may be associated with increased commercial, industrial, and business activity during the working week.
+
+The results suggest that weekly human activity patterns are another factor associated with ERCOT electricity demand.
+
+Finding #5: Seasonal Electricity Demand
+
+The seasonal analysis shows that summer has the highest average electricity demand in the ERCOT system, at approximately 57,000 MW.
+
+Winter has the lowest average demand, at approximately 42,500 MW. Spring has a similar average, while fall experience moderately higher demand.
+
+The difference between summer and winter suggests that seasonal conditions may play an important role in electricity consumption. Increased air-conditioning usage during hot Texas summers is a possible explanation that can be investigated further using weather data.
+
+Finding #7: Highest Electricity Demand Observations
+
+The 10 highest hourly electricity demand observations on the ERCOT dataset all occurred during July and August 2026.
+
+The highest recorded observation was 91,075 MW on July 22, 2026, at 6:00 PM local time.
+
+All 10 observation occurred between 4:00 PM and 7:00 PM local time, suggesting that extreme electricity demand is concentrated during late afternoon and early evening periods.
+
+Conclusion: Summer evening and afternoon periods are important times for monitoring electricity demand in Texas. Further analysis using temperature data could help investigate whether extreme heat contributes to these demand peaks.
+
+Finding #8: Seasonal Electricity Demand Patterns
+
+The seasonal analysis of ERCOT electricity demand revealed substantial differences between seasons.
+
+Winter: 42,629 MW
+Spring: 42,917 MW
+Summer: 56,876 MW
+Fall: 45,915 MW
+
+Summer recorded the highest and best average demand, approximately 33% higher than winter.
+
+Conclusion: Electricity demand in Texas is way higher during summer than during the other seasons. Further investigation using temperature data could help determine how much of this pattern is associated with cooling demand.
+
+Finding #9: Weekday vs. Weekend Electricity Demand
+
+The analysis found that average ERCOT electricity demand was higher on weekdays than weekends.
+
+Weekday average: 47,782 MW
+Weekend average: 45,827 MW
+
+Weekday demand was approximately 1,955 MW (4.3%) higher than weekend demand.
+
+Conclusion: Electricity demand is higher during weekdays than weekends in the dataset. Commercial and industrial activity may contribute to this difference, although additional data would be needed to establish the causes.
+
+Finding #10: Electricity Demand by Day of the Week
+
+The analysis revealed differences in electricity demand across the seven days of the week.
+
+Tuesday had the highest average demand at approximately 47,893 MW.
+Sunday had the lowest average demand at approximately 45,599 MW.
+Weekday demand remained relatively consistent, while demand decreased during the weekend.
+
+the difference between Tuesday and Sunday was approximately 2,294 MW.
+
+Conclusion: ERCOT electricity demand tends to be higher during weekdays, with the lowest average demand occurring on Sunday. Commercial and industrial activity may contribute to this pattern, although additional data is needed to establish the causes.
+
+Finding #12: Electricity Demand by Temperature Range
+
+Houston temperature data reveals a U-shaped relationship with ERCOT electricity demand. Average demand was lowest between 60°F and 70°F, at approximately 38,772 MW. Demand increased during both colder and hotter conditions. Temperatures above 100°F were associated with the highest average demand, approximately 81,103 MW, although this category contained only 75 observations. Temperatures below 30°F also showed elevated average demand of approximately 61,849 MW across 343 observations.
+
+These findings suggest that extreme weather conditions are associated with increased electricity demand, potentially due to cooling and heating requirements.
+
+Finding #13: Comparing Temperature and Electricity Demand Across Four Texas Cities
+
+All four cities are showing a similar U-shaped relationship between local temperature and statewide ERCOT electricity demand. Average demand is lowest at moderate temperatures and increases during both hotter and colder conditions. The pattern is consistent across Pearland, Houston, San Antonio, and Dallas, suggesting that temperature is an important factor associated with electricity demand across the study period.
+
+Finding #14: Seasonal Electricity Demand and Temperature Patterns
+
+Summer recorded the highest average ERCOT electricity demand at approximately 56,876 MW, while winter recorded the lowest at approximately 42,629 MW. Summer demand was approximately 33.4% higher than winter demand.
+
+Temperature data from Houston, Pearland, San Antonio, and Dallas also showed that summer was the hottest season across all four cities. these results demonstrate a strong seasonal pattern in Texas electricity demand, with higher demand occurring during hotter months.

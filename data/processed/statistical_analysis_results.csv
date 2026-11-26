@@ -1,0 +1,5 @@
+City,Pearson_Correlation,Spearman_Correlation,Linear_R2,Quadratic_R2,Records
+Houston,0.501,0.597,0.251,0.569,99409
+Dallas,0.56,0.609,0.313,0.653,99409
+Pearland,0.489,0.594,0.239,0.564,99409
+San Antonio,0.559,0.623,0.313,0.636,99409

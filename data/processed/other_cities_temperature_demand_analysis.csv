@@ -1,0 +1,28 @@
+City,Temperature_Range,Average_Demand,Number_of_Records
+Dallas,Below 30°F,57173.0,1449
+Dallas,30–40°F,45508.48,4740
+Dallas,40–50°F,40597.4,9947
+Dallas,50–60°F,38451.09,13608
+Dallas,60–70°F,39402.11,17838
+Dallas,70–80°F,45456.31,23532
+Dallas,80–90°F,55570.4,18764
+Dallas,90–100°F,67640.06,8707
+Dallas,Above 100°F,78505.95,824
+Pearland,Below 30°F,62368.52,295
+Pearland,30–40°F,52548.47,1657
+Pearland,40–50°F,44140.51,6160
+Pearland,50–60°F,39575.01,10916
+Pearland,60–70°F,38719.34,18252
+Pearland,70–80°F,44396.5,34379
+Pearland,80–90°F,57750.11,23700
+Pearland,90–100°F,69935.38,4030
+Pearland,Above 100°F,79875.2,20
+San Antonio,Below 30°F,60920.27,521
+San Antonio,30–40°F,50156.26,2475
+San Antonio,40–50°F,42440.56,7164
+San Antonio,50–60°F,38989.7,12217
+San Antonio,60–70°F,38479.28,18110
+San Antonio,70–80°F,44245.19,28840
+San Antonio,80–90°F,54953.13,19563
+San Antonio,90–100°F,66801.15,9706
+San Antonio,Above 100°F,76182.85,813
